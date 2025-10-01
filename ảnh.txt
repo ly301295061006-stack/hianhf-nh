@@ -1,0 +1,88 @@
+<div class="gallery">
+  <h2>Trạm 4: Hồn vị bản làng – Hương vị Tày Nùng</h2>
+  <p>Click vào từng món ăn để xem nguyên liệu, cách làm và ý nghĩa văn hóa.</p>
+
+  <!-- Khâu nhục -->
+  <div class="item">
+    <img src="https://drive.google.com/uc?export=view&id=1bTO4hENZ6G46lGY3Vc4M1l0olvtmT4Lt" 
+         alt="Khâu nhục" onclick="showInfo('infoKhauNhuc')" style="width:180px;cursor:pointer;">
+    <p>Khâu nhục</p>
+  </div>
+
+  <!-- Bánh khảo -->
+  <div class="item">
+    <img src="https://drive.google.com/uc?export=view&id=1CLR6io2RZrzta1B0h-ishAF2CGB09qK-" 
+         alt="Bánh khảo" onclick="showInfo('infoBanhKhao')" style="width:180px;cursor:pointer;">
+    <p>Bánh khảo</p>
+  </div>
+
+  <!-- Chè lam -->
+  <div class="item">
+    <img src="https://drive.google.com/uc?export=view&id=1scLwQ9kEprDC6IQJF33rS-hl5lYNRnMO" 
+         alt="Chè lam" onclick="showInfo('infoCheLam')" style="width:180px;cursor:pointer;">
+    <p>Chè lam</p>
+  </div>
+
+  <!-- Bánh chưng Tày -->
+  <div class="item">
+    <img src="https://drive.google.com/uc?export=view&id=1OhN6miiedVJOhfNbSa-SrL2LpK8iHgpE" 
+         alt="Bánh chưng Tày" onclick="showInfo('infoBanhChung')" style="width:180px;cursor:pointer;">
+    <p>Bánh chưng Tày</p>
+  </div>
+</div>
+
+<!-- Popup chi tiết từng món -->
+<div id="infoKhauNhuc" class="info-popup">
+  <div class="info-content">
+    <span onclick="closeInfo('infoKhauNhuc')" style="cursor:pointer;float:right;">&times;</span>
+    <h4>Khâu nhục</h4>
+    <p><strong>Nguyên liệu:</strong> 1 con gà thiến béo, hành, tỏi, gừng, tiêu, muối, rau thơm, nước mắm, rượu trắng.</p>
+    <p><strong>Cách làm:</strong> Làm sạch gà, ướp gia vị 1-2 giờ. Hầm kỹ với rau thơm và gia vị để thịt mềm, thơm. Thưởng thức ngay trong lễ hội hoặc dùng cúng.</p>
+    <p><strong>Ý nghĩa:</strong> Biểu tượng lòng thành kính với thần linh, cầu sức khỏe, mùa màng bội thu, thể hiện tinh thần hiếu kính và đoàn kết cộng đồng Tày – Nùng.</p>
+  </div>
+</div>
+
+<div id="infoBanhKhao" class="info-popup">
+  <div class="info-content">
+    <span onclick="closeInfo('infoBanhKhao')" style="cursor:pointer;float:right;">&times;</span>
+    <h4>Bánh khảo</h4>
+    <p><strong>Nguyên liệu:</strong> Gạo nếp, mật mía, dầu ăn, dừa nạo (tùy khẩu vị).</p>
+    <p><strong>Cách làm:</strong> Trộn gạo nếp với mật mía, nặn thành bánh tròn hoặc hình vuông, hấp hoặc nướng. Có thể trang trí bằng dừa nạo hoặc lạc rang.</p>
+    <p><strong>Ý nghĩa:</strong> Dùng trong lễ hội và nghi lễ cúng, biểu tượng no đủ, hạnh phúc và sự đoàn kết cộng đồng.</p>
+  </div>
+</div>
+
+<div id="infoCheLam" class="info-popup">
+  <div class="info-content">
+    <span onclick="closeInfo('infoCheLam')" style="cursor:pointer;float:right;">&times;</span>
+    <h4>Chè lam</h4>
+    <p><strong>Nguyên liệu:</strong> Lạc rang, gạo nếp, mật mía, dầu ăn, vừng rang.</p>
+    <p><strong>Cách làm:</strong> Rang lạc, trộn với gạo nếp và mật mía, nắn thành thanh dài hoặc viên nhỏ. Rắc vừng rang lên trên.</p>
+    <p><strong>Ý nghĩa:</strong> Món ăn truyền thống dùng trong lễ hội, thể hiện sự ngọt ngào, niềm vui và niềm tự hào văn hóa dân tộc.</p>
+  </div>
+</div>
+
+<div id="infoBanhChung" class="info-popup">
+  <div class="info-content">
+    <span onclick="closeInfo('infoBanhChung')" style="cursor:pointer;float:right;">&times;</span>
+    <h4>Bánh chưng Tày</h4>
+    <p><strong>Nguyên liệu:</strong> Gạo nếp, đậu xanh, thịt lợn, lá dong hoặc lá chuối, muối.</p>
+    <p><strong>Cách làm:</strong> Gói gạo, đậu, thịt trong lá dong hoặc lá chuối, buộc chặt, hấp vài giờ. Bày trong lễ hội hoặc cúng tổ tiên.</p>
+    <p><strong>Ý nghĩa:</strong> Biểu tượng đất trời, lòng hiếu kính tổ tiên, tinh thần cộng đồng và sự hòa quyện văn hóa ẩm thực – lễ hội.</p>
+  </div>
+</div>
+
+<style>
+.gallery { display:flex; gap:20px; flex-wrap:wrap; margin-top:20px; }
+.item { text-align:center; }
+.info-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%, -50%);
+              background:#fff; padding:20px; border:2px solid #333; z-index:100; width:450px; 
+              box-shadow:0 0 15px #000; max-height:80%; overflow-y:auto; }
+.info-content h4 { margin-top:0; }
+img:hover { transform: scale(1.05); transition:0.3s; }
+</style>
+
+<script>
+function showInfo(id) { document.getElementById(id).style.display = 'block'; }
+function closeInfo(id) { document.getElementById(id).style.display = 'none'; }
+</script>
